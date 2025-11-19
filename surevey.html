@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">Survey Form</h1>
+    <p id="description">This is a short survey form.</p>
+
+    <form id="survey-form">
+      <!--Name Field-->
+      <label id="name-label" for="name">Full Name</label>
+      <input id="name" type="text" placeholder="John Smith" required />
+
+      <!--Email Field-->
+      <label id="email-label" for="email">Email Address</label>
+      <input id="email" type="email" placeholder="JohnSmith@email.com" required />
+
+      <!--Number Field-->
+      <label id="number-label" for="number">Age</label>
+      <input id="number" type="number" placeholder="1-120" min="1" max="120" required />
+
+      <!--Dropdown Field-->
+      <label for="dropdown">How did you hear about us?</label>
+      <select id="dropdown" name="referrer">
+        <option value="">Select One</option>
+        <option value="friend">Friend</option>
+        <option value="social media">Social Media</option>
+        <option value="other">Other</option>
+      </select>
+
+      <!--Radial Buttons-->
+      <p>Would you recommend us?</p>
+      <label>
+        <input type="radio" name="recommend" value="yes" required />Yes
+      </label>
+      <label>
+        <input type="radio" name="recommend" value="no" />No
+      </label>
+
+      <!--Checkboxes-->
+      <p>Select your interests:</p>
+<label>
+  <input type="checkbox" name="interests" value="tech" /> Tech
+</label>
+<label>
+  <input type="checkbox" name="interests" value="gaming" /> Gaming
+</label>
+<label>
+  <input type="checkbox" name="interests" value="reading" /> Reading
+</label>
+
+<!--Comments-->
+<label for="comments">Additional comments</label>
+<textarea id="comments" name="comments" placeholder="Write any additional comments here..."></textarea>
+
+<!--Submit Button-->
+<button id="submit" type="submit">Submit</button>
+
+    </form>
+  </body>
+</html>
